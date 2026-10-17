@@ -6,9 +6,9 @@ ContextWeft 是无界面的跨 Agent 上下文工具，目标是在现有 Agent 
 
 ## 导航
 
-- [无界面交接实现方案 v3](Headless-Handoff-Design)
-- [开发进展与下一阶段](Development-Status)
-- [接入与使用](Getting-Started)
+- [无界面交接实现方案 v3](https://github.com/vsvcode-ai/ContextWeft/wiki/Headless-Handoff-Design)
+- [开发进展与下一阶段](https://github.com/vsvcode-ai/ContextWeft/wiki/Development-Status)
+- [接入与使用](https://github.com/vsvcode-ai/ContextWeft/wiki/Getting-Started)
 - [仓库文档](https://github.com/vsvcode-ai/ContextWeft/tree/main/docs)
 
 ## 当前状态
